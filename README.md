@@ -67,14 +67,6 @@ A co-op hedge fund game on a deterministic finance engine, used as an ML lab whe
 
 ---
 
-## 💼 Experience
-
-- **Keshav Enterprises** · Intern (May to Aug 2026): ELT, RAG, and forecasting with deployment gating for a manufacturer
-- **Dataism Lab for Quantitative Finance, VT** · Undergraduate Researcher (Oct 2025 to Aug 2026): hybrid CNN + Transformer for high frequency price direction
-- **Uber** · Intern (Oct to Dec 2022): market analysis and product strategy for the "Uber Teens" prototype
-
----
-
 ## 🧠 Tech Stack
 
 **Languages**<br>
