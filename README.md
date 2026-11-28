@@ -2,9 +2,9 @@
 
 # Hi, I'm Krish Bansal 👋
 
-**CS @ Virginia Tech (May 2027)** · ML Engineering · LLM Systems · Data Engineering
+**CS @ Virginia Tech (May 2027)** · ML Engineering · Full Stack Development · LLM Systems · Data Engineering
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Fine+tuning+and+serving+LLMs+on+an+8+GB+GPU;Building+infra+that+measures+itself;Every+number+backed+by+a+test)](https://krishbansalofficial.github.io)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Fine+tuning+and+serving+LLMs+on+an+8+GB+GPU;Shipping+full+stack+apps+from+database+to+UI;Building+infra+that+measures+itself;Every+number+backed+by+a+test)](https://krishbansalofficial.github.io)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-E50914?style=for-the-badge&logo=googlechrome&logoColor=white)](https://krishbansalofficial.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishbansalofficial/)
@@ -14,9 +14,9 @@
 
 ---
 
-I build ML and backend systems end to end: train the model, serve it, measure it, and report the result honestly, including when the fancy approach loses. Right now that means fine tuned text to SQL agents, an LLM gateway in Go, and reinforcement learning on a simulator where the ground truth is known.
+I build ML and full stack systems end to end: train the model, build the API and the UI around it, measure it, and report the result honestly, including when the fancy approach loses. Right now that means fine tuned text to SQL agents, an LLM gateway in Go, and reinforcement learning on a simulator where the ground truth is known.
 
-**Open to new grad roles in ML engineering, data engineering, and AI infrastructure (US, starting 2027).**
+**Open to new grad roles in ML engineering, full stack development, data engineering, and AI infrastructure (US, starting 2027).**
 
 ---
 
@@ -124,6 +124,6 @@ A co-op hedge fund game on a deterministic finance engine, used as an ML lab whe
 
 <div align="center">
 
-**Hiring for ML, data, or AI infra?** → [krishbansal45@vt.edu](mailto:krishbansal45@vt.edu) · [LinkedIn](https://www.linkedin.com/in/krishbansalofficial/)
+**Hiring for ML, full stack, data, or AI infra?** → [krishbansal45@vt.edu](mailto:krishbansal45@vt.edu) · [LinkedIn](https://www.linkedin.com/in/krishbansalofficial/)
 
 </div>
